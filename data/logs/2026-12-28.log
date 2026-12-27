@@ -1,0 +1,56 @@
+﻿[00:46:57] ===== 수집 시작: 2026-12-28  =====
+[00:46:57] 네이버 많이 본 뉴스 랭킹 수집
+[00:47:00]   랭킹 기사 392건
+[00:47:00] 기초 말뭉치 수집 (연관도 분석용)
+[00:47:07]   '부동산' -> 누적 112건
+[00:47:12]   '아파트' -> 누적 212건
+[00:47:17]   '주택 시장' -> 누적 281건
+[00:47:21]   '부동산 정책' -> 누적 336건
+[00:47:26]   '주택' -> 누적 434건
+[00:47:31]   '상업용 부동산' -> 누적 445건
+[00:47:36]   '부동산 금융' -> 누적 487건
+[00:47:40]   '집값' -> 누적 541건
+[00:47:45]   '부동산 개발' -> 누적 589건
+[00:47:46] 선정 키워드: 집값, 전월세, 청약·분양, 강남권, 금리, 수익형부동산, 재건축·재개발, 미분양, 가계대출
+[00:47:46] 키워드 '집값' 수집 (검색어: 집값)
+[00:47:50]   원문 155건
+[00:47:51]   이슈 묶음 66개 -> 상위 10개 선정
+[00:47:51] 키워드 '전월세' 수집 (검색어: 전월세)
+[00:47:56]   원문 53건
+[00:47:56]   이슈 묶음 19개 -> 상위 10개 선정
+[00:47:56] 키워드 '청약·분양' 수집 (검색어: 청약, 분양)
+[00:48:05]   원문 204건
+[00:48:06]   이슈 묶음 86개 -> 상위 10개 선정
+[00:48:06] 키워드 '강남권' 수집 (검색어: 강남권)
+[00:48:10]   원문 60건
+[00:48:10]   이슈 묶음 28개 -> 상위 10개 선정
+[00:48:10] 키워드 '금리' 수집 (검색어: 부동산 금리, 대출 금리, PF 금리)
+[00:48:25]   원문 252건
+[00:48:26]   이슈 묶음 105개 -> 상위 10개 선정
+[00:48:26] 키워드 '수익형부동산' 수집 (검색어: 상업용 부동산, 수익형 부동산, 오피스텔)
+[00:48:39]   원문 101건
+[00:48:39]   이슈 묶음 42개 -> 상위 10개 선정
+[00:48:39] 키워드 '재건축·재개발' 수집 (검색어: 재건축, 재개발)
+[00:48:48]   원문 200건
+[00:48:49]   이슈 묶음 77개 -> 상위 10개 선정
+[00:48:49] 키워드 '미분양' 수집 (검색어: 미분양)
+[00:48:54]   원문 64건
+[00:48:54]   이슈 묶음 30개 -> 상위 10개 선정
+[00:48:54] 키워드 '가계대출' 수집 (검색어: 가계대출)
+[00:48:58]   원문 75건
+[00:48:59]   이슈 묶음 28개 -> 상위 10개 선정
+[00:48:59] 정부 부동산 정책 보도자료 수집 (국토교통부·금융위원회)
+[00:49:21]   요청 실패(1/3): https://www.molit.go.kr/USR/NEWS/m_71/lst.jsp?lcmspage=1 :: Unable to connect to the remote server
+[00:49:44]   요청 실패(2/3): https://www.molit.go.kr/USR/NEWS/m_71/lst.jsp?lcmspage=1 :: Unable to connect to the remote server
+[00:50:09]   요청 실패(3/3): https://www.molit.go.kr/USR/NEWS/m_71/lst.jsp?lcmspage=1 :: Unable to connect to the remote server
+[00:50:36]   요청 실패(1/3): https://www.molit.go.kr/USR/NEWS/m_71/lst.jsp?lcmspage=2 :: Unable to connect to the remote server
+[00:50:59]   요청 실패(2/3): https://www.molit.go.kr/USR/NEWS/m_71/lst.jsp?lcmspage=2 :: Unable to connect to the remote server
+[00:51:24]   요청 실패(3/3): https://www.molit.go.kr/USR/NEWS/m_71/lst.jsp?lcmspage=2 :: Unable to connect to the remote server
+[00:51:51]   요청 실패(1/3): https://www.fsc.go.kr/no010101?curPage=1 :: Unable to connect to the remote server
+[00:52:14]   요청 실패(2/3): https://www.fsc.go.kr/no010101?curPage=1 :: Unable to connect to the remote server
+[00:52:39]   요청 실패(3/3): https://www.fsc.go.kr/no010101?curPage=1 :: Unable to connect to the remote server
+[00:53:06]   요청 실패(1/3): https://www.fsc.go.kr/no010101?curPage=2 :: Unable to connect to the remote server
+[00:53:29]   요청 실패(2/3): https://www.fsc.go.kr/no010101?curPage=2 :: Unable to connect to the remote server
+[00:53:54]   요청 실패(3/3): https://www.fsc.go.kr/no010101?curPage=2 :: Unable to connect to the remote server
+[00:54:00]   신규 0건 (누적 96건)
+[00:54:03] ===== 완료: 키워드 9개, 기사 90건 저장 =====
